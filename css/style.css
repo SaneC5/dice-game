@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f1f1f1;
+    background: url('../img/dicebg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+}
+
+.all{
+    margin-top: 70px;
+    padding-top: 80px;
+    width: 500px;
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(242, 142, 255),0px 0px 20px rgb(242, 142, 255), 0px 0px 30px rgb(242, 142, 255);
+    border: 3px solid rgb(209, 164, 249);
+    
+}
+.game-container {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+ h1{
+    font-size: 70px;
+    text-shadow: 0px 0px 10px rgb(238, 105, 255),0px 0px 20px rgb(242, 142, 255), 0px 0px 30px rgb(242, 142, 255);
+ }
+.player {
+    text-align: center;
+}
+.player h2{
+    font-size: 30px;
+}
+
+.diceNshadow{
+    position: relative;
+}
+
+
+.shadow{
+    position: absolute;
+    bottom: -5%;
+    left: 29%;
+    background: #ffffff;
+    box-shadow: 0px 3px 5px rgb(242, 142, 255),0px 2px 15px rgb(242, 142, 255);
+    width: 60px;
+    height: 15px;
+    border-radius: 50%;
+    z-index: -1;
+}
+
+
+#player1-dice, #player2-dice {
+    width: 50px;
+    height: 50px;
+}
+
+#roll-button {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    padding: 10px 20px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: #e62aff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    box-shadow:0px 0px 10px rgb(242, 142, 255),0px 0px 20px rgb(242, 142, 255);
+    transition: background-color 0.5s ease-in-out, box-shadow 0.3s ease-in-out, transform 0.5s ease-in-out;
+}
+#roll-button:hover{
+    background-color: #c400de;
+    box-shadow:0px 0px 10px rgb(242, 142, 255),0px 0px 20px rgb(242, 142, 255), 0px 0px 25px rgb(242, 142, 255); 
+}
+#roll-button:active{
+    background-color: #9a00ae;
+    box-shadow:0px 0px 10px rgb(242, 142, 255),0px 0px 20px rgb(242, 142, 255), 0px 0px 30px rgb(242, 142, 255), 0px 0px 40px rgb(242, 142, 255); 
+    transform: scale(1.1);
+}
+
+h2 {
+    font-size: 50px;
+}
+
+#player1-dice, #player2-dice {
+    transition: transform 0.2s ease-in-out;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-10px); }
+    50% { transform: translateX(0); }
+    75% { transform: translateX(-10px); }
+    100% { transform: translateX(0); }
+}
+
+@keyframes jumpUp {
+    0% { transform: translateY(0) rotate(360deg); }
+    25% { transform: translateY(-90px); }
+    50% { transform: translateY(0) rotate(360deg); }
+    75% { transform: translateY(-40px); }
+    85% { transform: translateY(0px); }
+    95% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+.shake {
+    animation: shake 0.5s ease-in-out, jumpUp 0.4s ease-in-out;
+}
+
